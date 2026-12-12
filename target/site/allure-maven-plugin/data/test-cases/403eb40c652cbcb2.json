@@ -1,0 +1,59 @@
+{
+  "uid" : "403eb40c652cbcb2",
+  "name" : "Создание заказа без авторизации",
+  "fullName" : "org.example.CreateOrderTest.createOrderWithoutAuthReturnsError",
+  "historyId" : "799477826b3bd21b94183f6c4e52048a",
+  "time" : {
+    "start" : 1797102420434,
+    "stop" : 1797102420437,
+    "duration" : 3
+  },
+  "description" : "Запрос без токена должен вернуть 401 Unauthorized",
+  "descriptionHtml" : "<p>Запрос без токена должен вернуть 401 Unauthorized</p>\n",
+  "status" : "skipped",
+  "statusMessage" : "Баг qa-стенда: /api/orders без токена возвращает 200 вместо 401. ",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "package",
+    "value" : "org.example"
+  }, {
+    "name" : "testClass",
+    "value" : "org.example.CreateOrderTest"
+  }, {
+    "name" : "testMethod",
+    "value" : "createOrderWithoutAuthReturnsError"
+  }, {
+    "name" : "suite",
+    "value" : "Тесты создания заказа"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-GIDSBKH"
+  }, {
+    "name" : "thread",
+    "value" : "38172@DESKTOP-GIDSBKH.main(1)"
+  }, {
+    "name" : "framework",
+    "value" : "junit4"
+  }, {
+    "name" : "language",
+    "value" : "java"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "403eb40c652cbcb2.json",
+  "parameterValues" : [ ]
+}

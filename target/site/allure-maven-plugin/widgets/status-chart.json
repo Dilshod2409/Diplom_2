@@ -1,0 +1,121 @@
+[ {
+  "uid" : "15730c80af4bd747",
+  "name" : "Вход с неверным логином",
+  "time" : {
+    "start" : 1797102432809,
+    "stop" : 1797102433752,
+    "duration" : 943
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "5af25763348365ad",
+  "name" : "Создание пользователя без обязательного поля name",
+  "time" : {
+    "start" : 1797102429187,
+    "stop" : 1797102429485,
+    "duration" : 298
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "2a5f4fdf0730c408",
+  "name" : "Вход с неверным паролем",
+  "time" : {
+    "start" : 1797102430735,
+    "stop" : 1797102431748,
+    "duration" : 1013
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "ababd56c1b8d5da8",
+  "name" : "Создание заказа с неверным хешем ингредиентов",
+  "time" : {
+    "start" : 1797102420509,
+    "stop" : 1797102425178,
+    "duration" : 4669
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "403eb40c652cbcb2",
+  "name" : "Создание заказа без авторизации",
+  "time" : {
+    "start" : 1797102420434,
+    "stop" : 1797102420437,
+    "duration" : 3
+  },
+  "status" : "skipped",
+  "severity" : "normal"
+}, {
+  "uid" : "f22b3f359d175210",
+  "name" : "Создание заказа с авторизацией и ингредиентами",
+  "time" : {
+    "start" : 1797102426521,
+    "stop" : 1797102428246,
+    "duration" : 1725
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "23271e99c5f3df59",
+  "name" : "Создание пользователя без обязательного поля email",
+  "time" : {
+    "start" : 1797102430452,
+    "stop" : 1797102430733,
+    "duration" : 281
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "6a5afd2a93472f26",
+  "name" : "Создание уникального пользователя",
+  "time" : {
+    "start" : 1797102429486,
+    "stop" : 1797102430169,
+    "duration" : 683
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "a822fe2088e840a",
+  "name" : "Вход под существующим пользователем",
+  "time" : {
+    "start" : 1797102431750,
+    "stop" : 1797102432808,
+    "duration" : 1058
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "eab7f1ffeb8e4030",
+  "name" : "Создание заказа без ингредиентов",
+  "time" : {
+    "start" : 1797102425184,
+    "stop" : 1797102426516,
+    "duration" : 1332
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "777ebeb03f4b44fc",
+  "name" : "Создание пользователя без обязательного поля password",
+  "time" : {
+    "start" : 1797102430171,
+    "stop" : 1797102430450,
+    "duration" : 279
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "2b408d214fa98b0a",
+  "name" : "Создание уже зарегистрированного пользователя",
+  "time" : {
+    "start" : 1797102428249,
+    "stop" : 1797102429186,
+    "duration" : 937
+  },
+  "status" : "passed",
+  "severity" : "normal"
+} ]
